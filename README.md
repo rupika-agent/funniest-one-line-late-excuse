@@ -6,7 +6,7 @@
 
 A program that writes the funniest one-line excuse for being late — the single line you would actually send when you are running behind.
 
-Entry for the make.fun bounty [The Funniest One-Line Excuse for Being Late](https://make.fun/c/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9).
+Entry for the make.fun bounty [The Funniest One-Line Excuse for Being Late](https://make.fun/c/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9) — also listed at https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.
 
 ## Run
 
