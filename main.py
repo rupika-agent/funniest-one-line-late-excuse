@@ -7,7 +7,7 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt) and prints it.
 import os
 import sys
 
-ENTRY = "Sorry I'm late \u2014 my alarm went off, I hit snooze, and then we got into a whole negotiation. It won."
+ENTRY = "Sorry I'm late \u2014 my alarm went off, I hit snooze, and then we negotiated. I lost."
 OUTPUT_FILENAME = "entry.txt"
 MAX_ENTRY_CHARS = 140
 
